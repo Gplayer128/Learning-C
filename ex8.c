@@ -9,7 +9,7 @@ int main()
 
     for(int i = 1; i < 6; i++)
     {
-        printf("%d \t %d \t %d \t %d", i, n*i, n*10*i, n*100*i);
+        printf("%d \t %d \t %d \t %d \n", i, n*i, n*10*i, n*100*i);
     }
 
 
